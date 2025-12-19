@@ -1,0 +1,83 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Mebel do‘koni</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero-video fade-down">
+<video autoplay muted loop playsinline class="bg-video">
+<source src="video/hero.mp4" type="video/mp4">
+Sizning brauzeringiz video formatini qo‘llab-quvvatlamaydi.
+</video>
+<div class="hero-content">
+<h1>DAFNA 🌲</h1>
+<p>Uy uchun zamonaviy va qulay mebellar</p>
+</div>
+</header>
+<nav class="fade-down delay-1">
+<button id="themeToggle" class="theme-btn">🌙</button>
+<a href="#products">Katalog</a>
+<a href="#cart" id="cartBtn">🛒 Savat (<span id="cartCount">0</span>)</a>
+</nav>
+<main class="container">
+  <section id="products" class="products">
+  <div class="card fade-up">
+    <img src="./images/диван.jpg" alt="Divan">
+    <h3>Divan</h3><p>Narxi: 5 000 000 so'm</p>
+    <button onclick="addToCart('Divan',5000000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up delay-1">
+    <img src="./images/кресло.jpg" alt="Kreslo">
+    <h3>Kreslo</h3><p>Narxi: 2 000 000 so'm</p>
+    <button onclick="addToCart('Kreslo',2000000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up delay-2">
+    <img src="./images/стол.jpeg" alt="Stol">
+    <h3>Stol</h3><p>Narxi: 3 500 000 so'm</p>
+    <button onclick="addToCart('Stol',3500000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up">
+    <img src="images/Стул.jpg" alt="Stul">
+    <h3>Stul</h3><p>Narxi: 800 000 so'm</p>
+    <button onclick="addToCart('Stul',800000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up delay-1">
+    <img src="images/Шкаф.jpg" alt="Shkaf">
+    <h3>Shkaf</h3><p>Narxi: 4 200 000 so'm</p>
+    <button onclick="addToCart('Shkaf',4200000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up delay-2">
+    <img src="./images/кровать.png" alt="Krovat">
+    <h3>Krovat</h3><p>Narxi: 6 000 000 so'm</p>
+    <button onclick="addToCart('Krovat',6000000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up">
+    <img src="images/Комод.jpg" alt="Komod">
+    <h3>Komod</h3><p>Narxi: 2 700 000 so'm</p>
+    <button onclick="addToCart('Komod',2700000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up delay-1">
+    <img src="images/Журнальный стол.jpg" alt="Jurnal stoli">
+    <h3>Jurnal stoli</h3><p>Narxi: 1 500 000 so'm</p>
+    <button onclick="addToCart('Jurnal stoli',1500000)">Savatchaga qo‘shish</button>
+  </div>
+  <div class="card fade-up delay-2">
+    <img src="images/ТВ тумба.jpg" alt="TV tumba">
+    <h3>TV tumba</h3><p>Narxi: 2 300 000 so'm</p>
+    <button onclick="addToCart('TV tumba',2300000)">Savatchaga qo‘shish</button>
+  </div>
+</section>
+
+  <section id="cart" class="cart fade-up">
+    <h2>Savatcha</h2>
+    <ul id="cartList"></ul>
+    <h3>Jami: <span id="total">0</span> so'm</h3>
+    <button class="clear" onclick="clearCart()">Tozalash</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

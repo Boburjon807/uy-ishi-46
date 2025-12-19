@@ -1,0 +1,36 @@
+/* style.css */
+body{font-family:'Segoe UI',sans-serif;background:linear-gradient(120deg,#f5efe6,#e6d3c3);margin:0;transition:.4s}
+body.dark{background:#121212;color:#eee}
+/* Video hero */
+.hero-video{position:relative;height:300px;overflow:hidden;border-radius:0 0 20px 20px}
+.bg-video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.hero-content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-shadow:0 6px 20px rgba(0,0,0,.6)}
+nav{background:#5a4032;padding:12px;text-align:center}
+nav a{color:#fff;margin:0 15px;text-decoration:none;font-weight:bold;transition:.3s}
+nav a:hover{color:#ffd9b3}
+.theme-btn{margin-left:15px;padding:6px 10px;border-radius:50%;border:none;cursor:pointer;background:#333;color:#fff}
+.container{padding:30px}
+.products{display:flex;gap:25px;justify-content:center;flex-wrap:wrap}
+.card{background:#fff;padding:20px;border-radius:18px;width:230px;text-align:center;box-shadow:0 15px 30px rgba(0,0,0,.15);transition:.4s;overflow:hidden}
+.card:hover{transform:translateY(-12px) scale(1.03)}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:14px;margin-bottom:12px;transition:transform .5s,filter .5s}
+.card:hover img{transform:scale(1.1);filter:brightness(1.1)}
+
+
+.card button{margin-top:15px;background:linear-gradient(135deg,#6b4f3f,#8b6a55);color:#fff;border:none;padding:10px 15px;border-radius:20px;cursor:pointer}
+body.dark header{background:#1e1e1e}
+body.dark nav{background:#1a1a1a}
+body.dark .card{background:#1f1f1f;color:#eee}
+body.dark .cart{background:#1f1f1f}
+
+
+.cart{margin-top:50px;background:#fff;padding:30px;border-radius:20px;box-shadow:0 20px 35px rgba(0,0,0,.2)}
+.cart li{display:flex;justify-content:space-between;align-items:center;margin:10px 0}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{padding:5px 10px;border:none;border-radius:50%;cursor:pointer;background:#6b4f3f;color:#fff}
+.clear{background:crimson;color:#fff;border:none;padding:10px 15px;border-radius:15px;cursor:pointer}
+.fade-up{animation:fadeUp 1s forwards;opacity:0}
+.fade-down{animation:fadeDown 1s forwards;opacity:0}
+.delay-1{animation-delay:.3s}.delay-2{animation-delay:.6s}
+@keyframes fadeUp{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes fadeDown{from{transform:translateY(-40px);opacity:0}to{transform:translateY(0);opacity:1}}
